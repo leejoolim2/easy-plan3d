@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Easy Plan3D help</title><style>body{font-family:"Segoe UI","Malgun Gothic",sans-serif;max-width:46em;margin:2em auto;padding:0 1em;line-height:1.6;color:#222}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}table{border-collapse:collapse}</style>
+<h1>Easy Plan3D help</h1>
+<p>Fills the lots of a land use plan with simple buildings and shows them in 3D. <b>The arrangements are illustrations. They are not a design and not a check against building law.</b></p>
+<h2>Steps</h2>
+<ol><li><b>Lots.</b> Choose the polygon layer and the fields with the block name and the land use. Results of Easy CAD2Lots are recognised.</li>
+<li><b>Table of rules.</b> Make an empty table: it lists your lots. Fill in the numbers in a spreadsheet, save as CSV, and open it here. Later changes to the file are read when you press Create 3D. You can go on without a table, but then every number is an assumption.</li>
+<li><b>How to fill the lots.</b> Check the fill type and the assumed numbers of every land use. Yellow numbers are assumptions of the plugin.</li>
+<li><b>Ground.</b> Level ground, a DEM, or contours and spot heights.</li>
+<li>Press <b>Create 3D</b>. The 3D view and the result table open.</li></ol>
+<h2>Table of rules</h2>
+<table><tr><th>Column</th><th>Content</th></tr><tr><td>block_name</td><td>Joins the row to a lot; spaces and capitals do not matter. If it is empty, the row counts for all lots with its land_use. A block name must be used only once in the plan.</td></tr>
+<tr><td>bcr_max, far_max</td><td>Building coverage and floor area ratio in percent (60 or 60%)</td></tr><tr><td>floors_max</td><td>If empty: the assumption for the land use</td></tr>
+<tr><td>households</td><td>Planned households of the block. If empty, they follow from the floor area ratio. Whole floors are built, so a few can be missing; the notes say so. Only for rows with a block name.</td></tr><tr><td>unit_area_m2</td><td>Floor area of one household. If empty: the value under More settings</td></tr>
+<tr><td>fill_type</td><td>slabs, blocks, school, park, empty, own</td></tr><tr><td>source</td><td>Document and page. It is kept in the result table.</td></tr></table>
+<h2>Fill types</h2>
+<ul><li><b>Apartments:</b> spread over the lot, facing about south. Up to 18 floors they are slabs, above that more and more angled buildings. The distance in front of a building is 1.0 times the height of the building there; if that does not fit it goes down to 0.5, and the table says so. Shape, spread and distance follow 790 estates in ten Korean new towns (OpenStreetMap, © OpenStreetMap contributors). They stop at the households or the floor area ratio, whichever comes first.</li>
+<li><b>School and yard:</b> classrooms in the north, a sports field south of them. The limits are not filled up.</li>
+<li><b>Podium and tower:</b> podiums up to the coverage limit, then towers with the floor area that is left. Large lots get several.</li>
+<li><b>Park, Nothing:</b> no buildings. Roads and unknown uses get nothing.</li>
+<li><b>Own buildings:</b> taken from the layer chosen under More settings, with the fields floors, storey_m and above_m.</li></ul>
+<h2>Changing the result</h2>
+<ul><li>Select rows of the result table, choose another type and press Change and create again.</li>
+<li>Edit in Easy Massing hands the buildings of the selected lots to Easy Massing. Press Create 3D here to take your changes in. These lots are not overwritten. Households of own buildings are not counted, so they are missing from the total.</li></ul>
+<h2>Good to know</h2>
+<ul><li>Daylight, legal distances, building lines and parking are not checked. Distances between apartment buildings are approximate: they are measured straight out from the main walls, on level ground. The rule for your site is in the local building ordinance.</li>
+<li>School grounds are not levelled. The strips between lots are coloured as roads by their width only.</li><li>On a slope a building starts at its lowest ground. The ground is not cut or filled.</li>
+<li>Trees and paths are for the picture only.</li></ul></html>

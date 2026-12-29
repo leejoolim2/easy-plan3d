@@ -1,0 +1,20 @@
+[general]
+name=Easy Plan3D
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+supportsQt6=yes
+description=Turn a land use plan and its table of planned households and limits into a 3D illustration, with apartments spaced like built estates.
+version=0.2.1
+author=Joolim Lee
+email=joolim.works@gmail.com
+about=For a land use plan that has a table for its blocks: households, coverage, floor area ratio and floors. Choose the lots (for example the result of Easy CAD2Lots) and the table. Easy Plan3D aims at the planned number of households, arranges apartments with a pattern and distances measured on 790 Korean estates (data © OpenStreetMap contributors), gives schools a sports field, and puts everything on the ground of a DEM or contours in the 3D view of QGIS. A result table compares every lot with its planned values and says what did not fit. Single lots can be changed in Easy Massing and taken back. Other plugins also fill lots with buildings or count dwellings; the README names them. The arrangements are illustrations, not a design and not a check against building law.
+homepage=https://github.com/leejoolim2/easy-plan3d#readme
+tracker=https://github.com/leejoolim2/easy-plan3d/issues
+repository=https://github.com/leejoolim2/easy-plan3d
+license=GPL-2.0-or-later
+tags=3d,massing,land use,urban planning,urban design,households,apartments,floor area ratio,zoning,buildings
+category=Plugins
+icon=icon.svg
+experimental=True
+deprecated=False
+changelog=0.2.1: the table is read again at every run; missing households, own buildings and doubtful numbers in the table are reported. 0.2.0: apartments follow the pattern and the distances of built estates, schools with a yard, roads between the lots, closer views. 0.1.0: first test version.

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+docs/images/example_*.png
+easy_massing_results/
+easy_plan3d_results/
+*.aux.xml

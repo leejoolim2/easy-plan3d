@@ -1,0 +1,11 @@
+﻿block_name,land_use,bcr_max,far_max,floors_max,households,unit_area_m2,fill_type,source
+A1,,25,200,25,1050,112,,invented
+A2,,25,200,25,1000,112,,invented
+A3,,25,180,20,700,105,,invented
+M1,,60,400,35,380,115,,invented
+,상업용지,70,500,15,,,,invented
+,업무용지,60,400,15,,,,invented
+G1,,50,250,6,,,,invented
+N1,,60,200,4,,,,invented
+R1,,60,150,3,,,,invented
+R2,,60,150,3,,,,invented
